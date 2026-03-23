@@ -1,0 +1,101 @@
+AWACS Governance Framework
+Copyright (c) 2026 Dustin Winkler, AWACS LLC (awacs.ai)
+
+================================================================================
+CODE & TEMPLATES (CLAUDE.md files, scripts, IaC, configuration templates)
+================================================================================
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use these files except in compliance with the License.
+
+You may obtain a copy of the License at:
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software and
+templates distributed under the License are distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and limitations
+under the License.
+
+Summary of Apache 2.0 permissions:
+- Use commercially
+- Modify and distribute
+- Patent use
+- Private use
+REQUIREMENTS:
+- Include this copyright notice and license in any copy or substantial portion
+- State any changes made to original files
+- Attribution to Dustin Winkler, AWACS LLC must remain intact
+
+================================================================================
+METHODOLOGY & DOCUMENTATION
+================================================================================
+
+The AWACS AI Governance Methodology, including but not limited to:
+- The two-tier CLAUDE.md governance architecture
+- The trust boundary model (human judgment / AI execution division of labor)
+- The root-cause-to-rule traceability pattern
+- The compounding knowledge capture methodology
+- The RCA 4-category format (AI Behavioral, Human Process, Systemic, Knowledge Gaps)
+- The Stop Flailing Rule and Rollback-Ready Rule as named governance patterns
+- Any documentation, writeups, blog posts, or training materials in this repo
+
+...is licensed under Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0).
+
+You may obtain a copy of the License at:
+    https://creativecommons.org/licenses/by-nc/4.0/
+
+Summary of CC BY-NC 4.0 permissions:
+- Share and adapt freely for non-commercial purposes
+- Must give appropriate credit to Dustin Winkler, AWACS LLC (awacs.ai)
+- Must indicate if changes were made
+- Must link to the original source
+RESTRICTION:
+- Commercial use of the methodology requires explicit written permission
+- Contact: dustin@awacs.ai
+
+================================================================================
+ATTRIBUTION REQUIREMENT (BOTH LICENSES)
+================================================================================
+
+Any use, fork, derivative work, or reference to this framework must include:
+
+    "Based on the AWACS Governance Framework by Dustin Winkler, AWACS LLC
+     https://awacs.ai | https://github.com/Dwink213"
+
+This attribution must appear in:
+- Any README or documentation that references this framework
+- Any CLAUDE.md files derived from these templates
+- Any training materials, courses, or workshops that teach this methodology
+- Any commercial products that incorporate these patterns
+
+================================================================================
+WHAT THIS MEANS IN PLAIN ENGLISH
+================================================================================
+
+DO:
+- Fork this repo and use the CLAUDE.md templates for your own projects
+- Modify the templates for your environment
+- Share the framework with your team
+- Reference and cite the methodology in your own writing with attribution
+- Use this in open source projects
+
+DO NOT:
+- Sell the methodology as your own product or training course
+- Remove copyright headers from files
+- Rebrand the framework without permission
+- Include in paid courses or consulting deliverables without permission
+
+COMMERCIAL LICENSING:
+If you want to use this methodology in a paid product, course, or consulting
+engagement, contact dustin@awacs.ai to discuss licensing terms.
+
+================================================================================
+
+First committed to GitHub: March 2026
+First rule written 4,000 miles from the hardware.
+
+AWACS LLC | Raleigh, NC
+awacs.ai | github.com/Dwink213
+dustin@awacs.ai
